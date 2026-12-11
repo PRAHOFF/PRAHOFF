@@ -12,5 +12,4 @@
 | **Probor** · салон красоты | [Открыть сайт](https://prahoff.github.io/probor/) | [Скриншоты и описание](https://github.com/PRAHOFF/probor-portfolio#readme) |
 | **БиДжи** · салон красоты | [Открыть сайт](https://prahoff.github.io/begorgeous/) | [Скриншоты и описание](https://github.com/PRAHOFF/begorgeous-portfolio#readme) · [Карусель](https://prahoff.github.io/begorgeous/showcase/) |
 | **Шевелюра** · салон красоты | [Открыть сайт](https://prahoff.github.io/shevelyura/) | [Скриншоты и описание](https://github.com/PRAHOFF/shevelyura-portfolio#readme) · [Карусель](https://prahoff.github.io/shevelyura/showcase.html) |
-
 | **Шаблон салона** · универсальный макет | [Открыть сайт](https://prahoff.github.io/salon-starter/) | Демонстрация без данных салона |
