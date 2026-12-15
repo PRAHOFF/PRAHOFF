@@ -10,4 +10,5 @@
 | **Probor** · салон красоты | [Открыть сайт](https://prahoff.github.io/probor/) | [Скриншоты и описание](https://github.com/PRAHOFF/probor-portfolio#readme) |
 | **БиДжи** · салон красоты | [Открыть сайт](https://prahoff.github.io/begorgeous/) | [Скриншоты и описание](https://github.com/PRAHOFF/begorgeous-portfolio#readme) · [Карусель](https://prahoff.github.io/begorgeous/showcase/) |
 | **Шевелюра** · салон красоты | [Открыть сайт](https://prahoff.github.io/shevelyura/) | [Скриншоты и описание](https://github.com/PRAHOFF/shevelyura-portfolio#readme) · [Карусель](https://prahoff.github.io/shevelyura/showcase.html) |
-| **Фоткай Детка** · фотостудия | [Открыть сайт](https://prahoff.github.io/fotkai-detka/) · [Демо брони](https://prahoff.github.io/fotkai-detka/?view=booking) | [Скриншоты и описание](https://prahoff.github.io/portfolio/#fotkai-detka) |
+| **Фоткай Детка — Вариант-1** · фотостудия | [Открыть сайт](https://prahoff.github.io/fotkai-detka/variant-1.html) | [Скриншоты и описание](https://prahoff.github.io/portfolio/#fotkai-detka-v1) |
+| **Фоткай Детка — Вариант-2** · фотостудия | [Открыть сайт](https://prahoff.github.io/fotkai-detka/) | [Скриншоты и описание](https://prahoff.github.io/portfolio/#fotkai-detka) |
